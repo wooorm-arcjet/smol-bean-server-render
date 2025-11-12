@@ -1,0 +1,10 @@
+{
+	"devDependencies": {
+		"@types/node": "^24.10.1"
+	},
+	"name": "smol-bean-server",
+	"private": true,
+	"scripts": {},
+	"type": "module",
+	"version": "0.0.0"
+}
